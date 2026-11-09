@@ -120,7 +120,7 @@ I'm a **Full-Stack Developer** from Chattogram, Bangladesh, graduated B.Sc. in C
 | Nov 2025 – Jul 2026 | Assistant Web Secretary (Backend)    | IIUCCPS       |
 | Oct 2025 – Feb 2026 | Web Developer Intern                 | UIAS (Remote) |
 | Jul 2024 – Aug 2025 | Teaching Assistant, Data Structures | IIUC          |
-| Jan 2025 – Aug 2025 | Bootcamp Co-ordinator                | IIUCCPS       |
+| Jan 2025 – Aug 2025 | Bootcamp Coordinator                | IIUCCPS       |
 | Jul 2023 – Dec 2024 | Bootcamp Mentor                      | IIUCCPS       |
 | Jul 2023 – Dec 2023 | Bootcamp Trainer                     | IIUCCPS       |
 | 2024 – Present      | Open Source Contributor              | freeCodeCamp  |
@@ -165,7 +165,7 @@ I'm a **Full-Stack Developer** from Chattogram, Bangladesh, graduated B.Sc. in C
 
 | Period | Contest | Rank | Team |
 |---|---|---|---|
-| Nov 2024 | Inter University Programming Contest (CUSS) | **20th** | IIUC_ZeroPlan |
+| Nov 2024 | Inter-University Programming Contest (CUSS) | **20th** | IIUC_ZeroPlan |
 | Nov 2024 | ICPC Preliminary Contest 2024 | **288th** | IIUC_ZeroPlan |
 | Feb 2024 | NCPC Preliminary Contest | **241st** | IIUC_Groot |
 | Oct 2023 | ICPC Preliminary Contest 2023 | **191st**, Honorable Mention | IIUC_Synthroid |
