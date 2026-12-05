@@ -9,8 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://azad12614.onrender.com/" target="_blank">
+  <a href="https://azad12614.me/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://azad12614.onrender.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Mirror-000000?style=for-the-badge&logo=render&logoColor=white" />
   </a>
   <a href="https://github.com/azad12614/azad12614/blob/HEAD/Abdullah_Al_Azad.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume-PDF-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
@@ -131,13 +134,13 @@ I'm a **Full-Stack Developer** from Chattogram, Bangladesh, graduated B.Sc. in C
 
 | Project                                                            | Stack                                                                               | Description                                                                                                                   |
 | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| [GhorBazar](https://github.com/azad12614/GhorBazar)                | TanStack Start, Hono, RPC, Bun, Drizzle, Better Auth, PostgreSQL, Docker, TS        | Full-stack building materials marketplace for Bangladesh                                                                      |
-| [CF Ladder](https://github.com/azad12614/Ladder)                   | MERN, JWT, Axios                                                                    | Codeforces training platform with admin controls and progress tracking                                                        |
-| [Cloud Campus](https://github.com/azad12614/Cloud_Campus)          | MERN, REST APIs                                                                     | Academic portal for IIUC CSE department                                                                                       |
-| [Task Tracker](https://github.com/azad12614/TaskTracker)           | MERN, JWT Auth                                                                      | Task management app with CRUD features and authentication                                                                     |
-| [Portfolio](https://github.com/azad12614/Portfolio_2.0)            | React, Vite, CSS                                                                    | Personal portfolio showcasing skills, projects, and journey                                                                   |
+| [GhorBazar](https://github.com/azad12614/GhorBazar)                | TanStack Start, Hono, RPC, Bun, Drizzle, Better Auth, PostgreSQL, Docker, TS        | Full-stack building materials marketplace for Bangladesh · [Live](https://ghorbazar-web.onrender.com) |
+| [CF Ladder](https://github.com/azad12614/Ladder)                   | MERN, JWT, Axios                                                                    | Codeforces training platform with admin controls and progress tracking · [Live](https://cf-ladder.onrender.com/) |
+| [Cloud Campus](https://github.com/azad12614/Cloud_Campus)          | MERN, REST APIs                                                                     | Academic portal for IIUC CSE department · [Live](https://cloud-campus.onrender.com/) |
+| [Task Tracker](https://github.com/azad12614/TaskTracker)           | MERN, JWT Auth                                                                      | Task management app with CRUD features and authentication · [Live](https://tasktracker12614.onrender.com/) |
+| [Portfolio](https://github.com/azad12614/Portfolio_2.0)            | React, Vite, CSS                                                                    | Personal portfolio showcasing skills, projects, and journey · [Live](https://azad12614.me) |
 | [Ticket Pipeline](https://github.com/azad12614/Ticket_Pipeline) | Node.js, TypeScript, Express 5, PostgreSQL, SQS (LocalStack), Portkey AI, Socket.io, Zod, Docker | Async AI-powered support ticket pipeline with 2-phase AI (triage + draft), queue-based worker, and real-time Socket.io events |
-| [MTAcademy](https://mtacademy.au/) | Next.js, React, TypeScript, Python, FastAPI, PostgreSQL, Playwright, Stripe | Client product: production SaaS platform for corporate training sales (private repository) |
+| [MTAcademy](https://mtacademy.au/) | Next.js, React, TypeScript, Python, FastAPI, PostgreSQL, Playwright, Stripe | Client product: production SaaS platform for corporate training sales (private repository) · [Live](https://mtacademy.au/) |
 
 ---
 
