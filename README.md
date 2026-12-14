@@ -36,7 +36,7 @@
 I'm a **Full-Stack Developer** from Chattogram, Bangladesh, graduated B.Sc. in Computer Science and Engineering from **International Islamic University Chittagong (Dec 2025)**, now pursuing a part-time **M.Eng in CSE at CUET (2026–2028)**. I specialize in building scalable, secure, and user-focused web applications with modern TypeScript-based stacks.
 
 <p align="center">
-  💼 <strong>Software Engineer (Contract)</strong>, client product mtacademy.au (Aug 2026 – Present)<br>
+  💼 <strong>Software Engineer (Contract)</strong>, client product mtacademy.au (Aug 2026 – Nov 2026)<br>
   📍 Chattogram, Bangladesh
 </p>
 
@@ -45,7 +45,7 @@ I'm a **Full-Stack Developer** from Chattogram, Bangladesh, graduated B.Sc. in C
 ## 🎯 Current Focus
 
 <p align="center">
-  🚀 <strong>mtacademy.au</strong> (client product): production SaaS platform, full-stack engineering<br>
+  🚀 <strong>Jontro</strong>: free PDF and image tools that run in your browser<br>
   🧑‍💻 <strong>freeCodeCamp</strong>: open-source contributor
 </p>
 
@@ -119,7 +119,7 @@ I'm a **Full-Stack Developer** from Chattogram, Bangladesh, graduated B.Sc. in C
 
 | Period              | Role                                 | Organization  |
 | ------------------- | ------------------------------------ | ------------- |
-| Aug 2026 – Present  | Software Engineer (Contract)         | Independent (client: mtacademy.au) |
+| Aug 2026 – Nov 2026 | Software Engineer (Contract)         | Independent (client: mtacademy.au) |
 | Nov 2025 – Jul 2026 | Assistant Web Secretary (Backend)    | IIUCCPS       |
 | Oct 2025 – Feb 2026 | Web Developer Intern                 | UIAS (Remote) |
 | Jul 2024 – Aug 2025 | Teaching Assistant, Data Structures | IIUC          |
@@ -134,13 +134,14 @@ I'm a **Full-Stack Developer** from Chattogram, Bangladesh, graduated B.Sc. in C
 
 | Project                                                            | Stack                                                                               | Description                                                                                                                   |
 | ------------------------------------------------------------------ | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| [GhorBazar](https://github.com/azad12614/GhorBazar)                | TanStack Start, Hono, RPC, Bun, Drizzle, Better Auth, PostgreSQL, Docker, TS        | Full-stack building materials marketplace for Bangladesh · [Live](https://ghorbazar-web.onrender.com) |
-| [CF Ladder](https://github.com/azad12614/Ladder)                   | MERN, JWT, Axios                                                                    | Codeforces training platform with admin controls and progress tracking · [Live](https://cf-ladder.onrender.com/) |
-| [Cloud Campus](https://github.com/azad12614/Cloud_Campus)          | MERN, REST APIs                                                                     | Academic portal for IIUC CSE department · [Live](https://cloud-campus.onrender.com/) |
-| [Task Tracker](https://github.com/azad12614/TaskTracker)           | MERN, JWT Auth                                                                      | Task management app with CRUD features and authentication · [Live](https://tasktracker12614.onrender.com/) |
-| [Portfolio](https://github.com/azad12614/Portfolio_2.0)            | React, Vite, CSS                                                                    | Personal portfolio showcasing skills, projects, and journey · [Live](https://azad12614.me) |
-| [Ticket Pipeline](https://github.com/azad12614/Ticket_Pipeline) | Node.js, TypeScript, Express 5, PostgreSQL, SQS (LocalStack), Portkey AI, Socket.io, Zod, Docker | Async AI-powered support ticket pipeline with 2-phase AI (triage + draft), queue-based worker, and real-time Socket.io events |
 | [MTAcademy](https://mtacademy.au/) | Next.js, React, TypeScript, Python, FastAPI, PostgreSQL, Playwright, Stripe | Client product: production SaaS platform for corporate training sales (private repository) · [Live](https://mtacademy.au/) |
+| [GhorBazar](https://github.com/azad12614/GhorBazar)                | TanStack Start, Hono, RPC, Bun, Drizzle, Better Auth, PostgreSQL, Docker, TS        | Full-stack building materials marketplace for Bangladesh · [Live](https://ghorbazar-web.onrender.com) |
+| [Cloud Campus](https://github.com/azad12614/Cloud_Campus)          | MERN, REST APIs                                                                     | Academic portal for IIUC CSE department, with JWT admin panel · [Live](https://cloud-campus.onrender.com/) |
+| [Ticket Pipeline](https://github.com/azad12614/Ticket_Pipeline) | Node.js, TypeScript, Express 5, PostgreSQL, SQS (LocalStack), Portkey AI, Socket.io, Zod, Docker | Async AI-powered support ticket pipeline with 2-phase AI (triage + draft), queue-based worker, and real-time Socket.io events |
+| [CF Ladder](https://github.com/azad12614/Ladder)                   | MERN, JWT, Axios                                                                    | Codeforces training platform with admin controls and progress tracking · [Live](https://cf-ladder.onrender.com/) |
+| [Jontro](https://github.com/azad12614/jontro) | TypeScript, Astro, React, Tailwind CSS, Web Workers, Cloudflare Workers | 27 PDF and image tools that run in your browser, with no uploads · [Live](https://jontro.azad-jishan2003.workers.dev/) |
+| [Portfolio](https://github.com/azad12614/Portfolio_2.0)            | React, Vite, CSS                                                                    | Personal portfolio showcasing skills, projects, and journey · [Live](https://azad12614.me) |
+| [Task Tracker](https://github.com/azad12614/TaskTracker)           | MERN, JWT Auth                                                                      | Task management app with CRUD features and authentication · [Live](https://tasktracker12614.onrender.com/) |
 
 ---
 
