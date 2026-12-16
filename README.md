@@ -10,10 +10,7 @@
 
 <p align="center">
   <a href="https://azad12614.me/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://azad12614.onrender.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Mirror-000000?style=for-the-badge&logo=render&logoColor=white" />
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=render&logoColor=white" />
   </a>
   <a href="https://github.com/azad12614/azad12614/blob/HEAD/Abdullah_Al_Azad.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume-PDF-B30B00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
@@ -21,11 +18,14 @@
   <a href="https://www.linkedin.com/in/abdullah-al-azad-12614-jishan" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  <a href="https://www.facebook.com/abdullah.2003.azad/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
   <a href="mailto:azad.jishan2003@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.facebook.com/abdullah.2003.azad/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  <a href="https://azad12614.onrender.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Mirror-000000?style=for-the-badge&logo=render&logoColor=gray" />
   </a>
 </p>
 
